@@ -1,2 +1,3 @@
 Video : change on menu
-<https://youtu.be/bW0jIiF-uoI>
+
+[![Watch the video](http://www.flyonsoft.com/Since_commit_629456c.gif)](https://youtu.be/bW0jIiF-uoI)
